@@ -1163,7 +1163,7 @@ plugins:
     url: https://github.com/HedleyLamaar/pinned-links
     description: Pins important short links to the top of the admin list with Regular and responsive Compact display modes.
     category: admin
-    tags: [admin, interface, pins, bookmarks]
+    tags: [interface, pins, bookmarks]
 
   - name: Piwik-YOURLS
     url: https://github.com/interfasys/piwik-yourls
