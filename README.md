@@ -331,12 +331,12 @@ Anything pushing a short URL or an event about it somewhere else: a share button
 - [Share to Configurable](https://github.com/Maingron/yourls-shareto-configurable) - Fully customize the Quick Share Box (also supports QR Codes, custom links and disabling the Share Box entirely).
 - [Share with Tumblr](https://gist.github.com/ozh/25b2074dd275ed091aa1869200894c4d) ☑️ - In the Quick Share box, add a one-click share to Tumblr link.
 - [Slack Notifier](https://github.com/jfix/yourls-plugin-slack-notifier) - Send a notification to a Slack channel whenever a new short URL is created.
+- [Telegram Bot](https://github.com/HedleyLamaar/yourls-telegram-bot) - Adds a Telegram bot to create generic or custom short links, view recent links, stats, and receive new link notifications.
 - [Telegram Notifier](https://github.com/XLixl4snSU/yourls-telegram-notifier) - Get a notification via Telegram whenever a new shortlink is created.
 - [Telegram Quickshare](https://github.com/ColinShark/YOURLS_tg-quickshare) - Quickly share a shortened URL via Telegram Messenger.
 - [wallabag](https://github.com/jonrandoem/yourls-wallabag) - Allows the sharing of the URL to a Wallabag installation (previously named Poche).
 - [Webhook Notification](https://github.com/Bluscream/yourls-webhook-plugin) - Sends a JSON POST webhook notification when a new link is created.
 - [Whatsapp quickshare](https://github.com/wissehes/Whatsapp-quickshare) - Allows you to share your short URL via WhatsApp.
-- [YOURLS Telegram Bot](https://github.com/HedleyLamaar/yourls-telegram-bot) - Adds a Telegram bot to create generic or custom short links, view recent links, and send link notifications.
 
 ### Preview, QR codes & thumbnails [▵](#plugins- "Back to plugins")
 
