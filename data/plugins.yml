@@ -211,18 +211,18 @@ plugins:
     description: Adds your Amazon Affiliate Tag to all Amazon URLs before redirection.
     category: monetization
     tags: [amazon, affiliate, referral]
-
-  - name: Amazon KDP
-    url: https://git.sebs.space/Sebs-Space/amazon_kdp
-    description: Redirects registered Amazon KDP book links to the visitor's local Amazon marketplace using Cloudflare geolocation.
-    category: redirection
-    tags: [amazon, kdp, geolocation, cloudflare, books]
     
   - name: Amazon Affiliate With Notice
     url: https://github.com/Trsmoothie/YOURLS-Amazon-Affiliate-With-Redirect-Notice
     description: Adds your Amazon Affiliate Tag to all Amazon URLs before redirection with a notice of Amazon Affiliate link usage.
     category: monetization
     tags: [amazon, affiliate, disclosure]
+
+  - name: Amazon KDP
+    url: https://git.sebs.space/Sebs-Space/amazon_kdp
+    description: Redirects registered Amazon KDP book links to the visitor's local Amazon marketplace using Cloudflare geolocation.
+    category: redirection
+    tags: [amazon, kdp, geolocation, cloudflare, books]
 
   - name: Anonymise
     url: https://github.com/wlabarron/yourls-anonymise
