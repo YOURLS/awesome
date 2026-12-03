@@ -211,7 +211,7 @@ plugins:
     description: Adds your Amazon Affiliate Tag to all Amazon URLs before redirection.
     category: monetization
     tags: [amazon, affiliate, referral]
-    
+
   - name: Amazon Affiliate With Notice
     url: https://github.com/Trsmoothie/YOURLS-Amazon-Affiliate-With-Redirect-Notice
     description: Adds your Amazon Affiliate Tag to all Amazon URLs before redirection with a notice of Amazon Affiliate link usage.
