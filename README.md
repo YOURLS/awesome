@@ -28,7 +28,7 @@ _Something missing or incorrect? Want to get your work listed? See how you can [
 ## Contents [▴](#custom-top "Back to top")
 
 - [Official Links](#official-links-) - Official guides and tools
-- [Plugins](#plugins-) - what makes YOURLS so versatile and powerful. Currently: **267** plugins listed.
+- [Plugins](#plugins-) - what makes YOURLS so versatile and powerful. Currently: **268** plugins listed.
 - [Themes](#themes-) - to customize how YOURLS looks
 - [Translations](#translations-) - YOURLS in your language
 - [Integrations](#integrations-) - Clients, plugins and apps built on YOURLS
@@ -61,7 +61,7 @@ What the YOURLS team provides to build and test a plugin.
 
 ## Plugins [▴](#custom-top "Back to top")
 
-All known plugins, from the community or the YOURLS team. Currently **267** of them.
+All known plugins, from the community or the YOURLS team. Currently **268** of them.
 
 **🔍 [Search and filter these plugins on awesome.yourls.org](https://awesome.yourls.org/#plugins)**
 
@@ -79,7 +79,7 @@ Willing to get your plugin featured here? Please [contribute](CONTRIBUTING.md)!
 | [Anti-spam, security, privacy & moderation](#anti-spam-security-privacy--moderation-) | 23 |
 | [Statistics, logs & analytics](#statistics-logs--analytics-) | 21 |
 | [API](#api-) | 16 |
-| [Admin interface](#admin-interface-) | 16 |
+| [Admin interface](#admin-interface-) | 17 |
 | [Database, cache, performance & infrastructure](#database-cache-performance--infrastructure-) | 15 |
 | [Sharing & notifications](#sharing--notifications-) | 17 |
 | [Preview, QR codes & thumbnails](#preview-qr-codes--thumbnails-) | 16 |
@@ -290,6 +290,7 @@ Anything reshaping the look, language, navigation or built-in tooling of the adm
 - [Language Switcher](https://github.com/gioxx/YOURLS-LanguageSwitcher) - Switch the YOURLS admin interface language from the Plugins page, without editing config.php.
 - [Logo Suite](https://github.com/gioxx/YOURLS-LogoSuite) - Customize the YOURLS admin panel with your own logo and title.
 - [No Version Check](https://github.com/YOURLS/YOURLS/issues/2851) ☑️ - Stop YOURLS from checking if a new release is available.
+- [Pinned Links](https://github.com/HedleyLamaar/pinned-links) - Pins important short links to the top of the admin list with Regular and responsive Compact display modes.
 - [Plugin Manager](https://github.com/gioxx/YOURLS-PluginManager) - Install, update and manage YOURLS plugins directly from the admin interface.
 - [PUNS](https://github.com/joshp23/YOURLS-PUNS) - A Plugin Update Notification System, providing a report-generating page and an API with optional email notifications.
 - [Remove The Share Function](https://github.com/seandrickson/YOURLS-Remove-the-Share-Function) - Remove the Share button and box that toggles the sharing options on the Admin page.
