@@ -28,7 +28,7 @@ _Something missing or incorrect? Want to get your work listed? See how you can [
 ## Contents [▴](#custom-top "Back to top")
 
 - [Official Links](#official-links-) - Official guides and tools
-- [Plugins](#plugins-) - what makes YOURLS so versatile and powerful. Currently: **268** plugins listed.
+- [Plugins](#plugins-) - what makes YOURLS so versatile and powerful. Currently: **269** plugins listed.
 - [Themes](#themes-) - to customize how YOURLS looks
 - [Translations](#translations-) - YOURLS in your language
 - [Integrations](#integrations-) - Clients, plugins and apps built on YOURLS
@@ -61,7 +61,7 @@ What the YOURLS team provides to build and test a plugin.
 
 ## Plugins [▴](#custom-top "Back to top")
 
-All known plugins, from the community or the YOURLS team. Currently **268** of them.
+All known plugins, from the community or the YOURLS team. Currently **269** of them.
 
 **🔍 [Search and filter these plugins on awesome.yourls.org](https://awesome.yourls.org/#plugins)**
 
@@ -74,7 +74,7 @@ Willing to get your plugin featured here? Please [contribute](CONTRIBUTING.md)!
 | Category | Plugins |
 | --- | ---: |
 | [Link creation, keywords & metadata](#link-creation-keywords--metadata-) | 32 |
-| [Redirection & link behaviour](#redirection--link-behaviour-) | 34 |
+| [Redirection & link behaviour](#redirection--link-behaviour-) | 35 |
 | [Authentication, users & access control](#authentication-users--access-control-) | 30 |
 | [Anti-spam, security, privacy & moderation](#anti-spam-security-privacy--moderation-) | 23 |
 | [Statistics, logs & analytics](#statistics-logs--analytics-) | 21 |
@@ -135,6 +135,7 @@ Anything changing what happens when a short URL is visited: status code, destina
 - [308-Instead](https://github.com/SBCV-apegram/308-instead) - Send a 308 (permanent) redirect instead of 301 (permanent) so the HTTP method is preserved.
 - [404 If Not Found](https://github.com/YOURLS/404-if-not-found) ☑️ - Give a 404 Not Found if the short URL is not found.
 - [Always-302](https://github.com/tinjaw/Always-302) - A newer alternative to 302-Instead.
+- [Amazon KDP](https://git.sebs.space/Sebs-Space/amazon_kdp) - Redirects registered Amazon KDP book links to the visitor's local Amazon marketplace using Cloudflare geolocation.
 - [Append Query String](https://github.com/drockney/append-qs) - Appends the query string to a long URL.
 - [BaseURL Rewrite](https://github.com/christian-krieg/yourls-plugin-base-url-rewrite) - Rewrite short URLs such that they point to alternative (base) URLs.
 - [Caching Disabled for Redirects](https://github.com/dgw/yourls-shorturl-no-cache) ☑️ - Send no-cache headers with shorturl redirects.
