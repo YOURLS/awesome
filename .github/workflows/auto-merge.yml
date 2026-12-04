@@ -1,8 +1,9 @@
+# yamllint disable rule:document-start
 # https://docs.github.com/actions
 
 name: Auto-merge
 
-on: pull_request_target
+on: pull_request
 
 permissions:
   pull-requests: write
