@@ -175,6 +175,20 @@ plugins:
     category: links
     tags: [blocklist, reserved, leetspeak]
 
+  - name: Affiliate Switch
+    url: https://github.com/joakimus74/yourls-affiliate-switch
+    description: Opt-in affiliate tags and an accessible disclosure page for short links.
+    category: monetization
+    tags: [affiliate, disclosure, accessibility]
+    tested: true
+
+  - name: AI Connector
+    url: https://github.com/joakimus74/yourls-ai-connector
+    description: YOURLS plugin and MCP server for shortening, updating, and installing plugins with an allowlist and confirmation.
+    category: api
+    tags: [mcp, ai, automation, plugin install]
+    tested: true
+
   - name: Allow Aliases
     url: https://github.com/adigitalife/yourls-allow-aliases
     description: Allow YOURLS to work with alias hostnames for the server.
@@ -652,6 +666,13 @@ plugins:
     category: bulk
     tags: [ttl, temporary, cleanup]
 
+  - name: External sign-in (OIDC)
+    url: https://github.com/joakimus74/yourls-oidc-login
+    description: Sign in with Google, Microsoft, Apple, GitHub, or another OpenID Connect issuer.
+    category: auth
+    tags: [oidc, openid connect, oauth, sso, login]
+    tested: true
+
   - name: Fallback URL
     url: https://github.com/ozh/yourls-fallback-url/
     description: Redirect to a custom URL when the short URL does not exist.
@@ -708,6 +729,13 @@ plugins:
     description: Forwards query params to the destination URL. Can exclude params by domain.
     category: redirection
     tags: [query string, parameters, utm]
+
+  - name: Front Page & Themes
+    url: https://github.com/joakimus74/yourls-front-themes
+    description: Public front page and shared accessible themes for the front page and login.
+    category: public-pages
+    tags: [front page, theme, accessibility, landing page]
+    tested: true
 
   - name: Fuzzy Keyword Suggestions
     url: https://github.com/philhagen/ltc-fuzzy-keyword-suggestions
@@ -794,6 +822,13 @@ plugins:
     description: Hide referrer on all or some short links.
     category: security
     tags: [referrer, tracking]
+
+  - name: Hide Version
+    url: https://github.com/joakimus74/yourls-hide-version
+    description: Hides the YOURLS version from visitors who are not signed in.
+    category: security
+    tags: [version, privacy, hardening]
+    tested: true
 
   - name: Hide Version String
     url: https://github.com/YOURLS/YOURLS/issues/1878#issuecomment-88450475
@@ -968,6 +1003,13 @@ plugins:
     tags: [quota, ttl, temporary]
     official: true
 
+  - name: Link check
+    url: https://github.com/joakimus74/yourls-link-checker
+    description: Batched checks of short link targets for broken destinations, with a private-address guard.
+    category: bulk
+    tags: [broken links, health check, link checker]
+    tested: true
+
   - name: log-login
     url: https://github.com/SweBarre/log-login
     description: Logs login attempts to YOURLS. To be used with fail2ban.
@@ -1139,6 +1181,13 @@ plugins:
     description: Protect URL creation on your public interface with a Time-based One-Time Password (TOTP).
     category: auth
     tags: [totp, mfa, public, security]
+
+  - name: Passkeys
+    url: https://github.com/joakimus74/yourls-passkeys
+    description: Passkey (WebAuthn) sign-in, with the password kept until a passkey exists, plus recovery codes.
+    category: auth
+    tags: [passkey, webauthn, login, passwordless, mfa]
+    tested: true
 
   - name: Password Protection
     url: https://github.com/MatthewC/yourls-password-protection
@@ -1313,6 +1362,13 @@ plugins:
     description: Design print-ready QR codes with colours, gradients, dot and corner shapes, a logo placed in the safe area, print check and built-in scan test.
     category: preview
     tags: [qr, logo, print, svg, download]
+    tested: true
+
+  - name: QR Styles
+    url: https://github.com/joakimus74/yourls-qr-styles
+    description: Named QR code styles for short links, refused below 7:1 contrast.
+    category: preview
+    tags: [qr code, qrcode, accessibility, contrast]
     tested: true
 
   - name: QueryString Forward
