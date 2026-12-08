@@ -666,13 +666,6 @@ plugins:
     category: bulk
     tags: [ttl, temporary, cleanup]
 
-  - name: External sign-in (OIDC)
-    url: https://github.com/joakimus74/yourls-oidc-login
-    description: Sign in with Google, Microsoft, Apple, GitHub, or another OpenID Connect issuer.
-    category: auth
-    tags: [oidc, openid connect, oauth, sso, login]
-    tested: true
-
   - name: Fallback URL
     url: https://github.com/ozh/yourls-fallback-url/
     description: Redirect to a custom URL when the short URL does not exist.
@@ -1181,13 +1174,6 @@ plugins:
     description: Protect URL creation on your public interface with a Time-based One-Time Password (TOTP).
     category: auth
     tags: [totp, mfa, public, security]
-
-  - name: Passkeys
-    url: https://github.com/joakimus74/yourls-passkeys
-    description: Passkey (WebAuthn) sign-in, with the password kept until a passkey exists, plus recovery codes.
-    category: auth
-    tags: [passkey, webauthn, login, passwordless, mfa]
-    tested: true
 
   - name: Password Protection
     url: https://github.com/MatthewC/yourls-password-protection
