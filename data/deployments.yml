@@ -50,6 +50,11 @@ deployments:
     description: One-click YOURLS install on any host offering Installatron.
     category: oneclick
 
+  - name: NoctHost
+    url: https://nocthost.com/apps/yourls
+    description: One-click YOURLS with MariaDB in Docker on your own cloud server (Vultr, DigitalOcean, Hetzner or Linode), billed hourly.
+    category: oneclick
+
   - name: Yunohost
     url: https://github.com/YunoHost-Apps/yourls_ynh
     description: YOURLS packaged as a Yunohost application.
