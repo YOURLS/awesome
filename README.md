@@ -28,7 +28,7 @@ _Something missing or incorrect? Want to get your work listed? See how you can [
 ## Contents [▴](#custom-top "Back to top")
 
 - [Official Links](#official-links-) - Official guides and tools
-- [Plugins](#plugins-) - what makes YOURLS so versatile and powerful. Currently: **269** plugins listed.
+- [Plugins](#plugins-) - what makes YOURLS so versatile and powerful. Currently: **275** plugins listed.
 - [Themes](#themes-) - to customize how YOURLS looks
 - [Translations](#translations-) - YOURLS in your language
 - [Integrations](#integrations-) - Clients, plugins and apps built on YOURLS
@@ -61,7 +61,7 @@ What the YOURLS team provides to build and test a plugin.
 
 ## Plugins [▴](#custom-top "Back to top")
 
-All known plugins, from the community or the YOURLS team. Currently **269** of them.
+All known plugins, from the community or the YOURLS team. Currently **275** of them.
 
 **🔍 [Search and filter these plugins on awesome.yourls.org](https://awesome.yourls.org/#plugins)**
 
@@ -76,16 +76,16 @@ Willing to get your plugin featured here? Please [contribute](CONTRIBUTING.md)!
 | [Link creation, keywords & metadata](#link-creation-keywords--metadata-) | 32 |
 | [Redirection & link behaviour](#redirection--link-behaviour-) | 35 |
 | [Authentication, users & access control](#authentication-users--access-control-) | 30 |
-| [Anti-spam, security, privacy & moderation](#anti-spam-security-privacy--moderation-) | 23 |
+| [Anti-spam, security, privacy & moderation](#anti-spam-security-privacy--moderation-) | 24 |
 | [Statistics, logs & analytics](#statistics-logs--analytics-) | 21 |
-| [API](#api-) | 16 |
+| [API](#api-) | 17 |
 | [Admin interface](#admin-interface-) | 17 |
 | [Database, cache, performance & infrastructure](#database-cache-performance--infrastructure-) | 15 |
 | [Sharing & notifications](#sharing--notifications-) | 17 |
-| [Preview, QR codes & thumbnails](#preview-qr-codes--thumbnails-) | 16 |
-| [Bulk operations & link lifecycle](#bulk-operations--link-lifecycle-) | 16 |
-| [Public pages, content & files](#public-pages-content--files-) | 13 |
-| [Monetization & affiliation](#monetization--affiliation-) | 8 |
+| [Preview, QR codes & thumbnails](#preview-qr-codes--thumbnails-) | 17 |
+| [Bulk operations & link lifecycle](#bulk-operations--link-lifecycle-) | 17 |
+| [Public pages, content & files](#public-pages-content--files-) | 14 |
+| [Monetization & affiliation](#monetization--affiliation-) | 9 |
 | [Development & debugging](#development--debugging-) | 7 |
 | [Misc / Others / Unsorted](#misc--others--unsorted-) | 3 |
 
@@ -218,6 +218,7 @@ Anything blocking abusive submissions, checking destinations against a reputatio
 - [Domain Limiter](https://bitbucket.org/quantumwebco/domain-limiter-yourls-plugin) - Fork of Nic Waller's plugin with the addition of an admin panel to edit the white list from the admin area.
 - [Google Safe Browsing](https://github.com/YOURLS/google-safe-browsing) ☑️ - Check every new URL against Google's Safe Browsing Lookup service.
 - [Hide Referrer](https://github.com/Sire/yourls-hide-referrer) - Hide referrer on all or some short links.
+- [Hide Version](https://github.com/joakimus74/yourls-hide-version) 🧪 - Hides the YOURLS version from visitors who are not signed in.
 - [HTTP:BL](https://github.com/joshp23/YOURLS-httpBL) - Prevent spam using the black list from Project Honeypot.
 - [Link Anonymizer](https://github.com/katzwebservices/YOURLS-Link-Anonymizer) - Generate a link that will take you to an anonymizer service.
 - [Original URL Regex Limiter](https://github.com/uniwue-rz/yourls-original-url-regex-limiter) - Allow and block original URLs not just with domain names like related plugins, but with regular expressions for more precise policies.
@@ -259,6 +260,7 @@ Anything collecting, filtering, enriching or displaying click data, or forwardin
 
 Anything whose purpose is the HTTP API itself: new actions, new output formats, new authentication for API calls.
 
+- [AI Connector](https://github.com/joakimus74/yourls-ai-connector) 🧪 - YOURLS plugin and MCP server for shortening, updating, and installing plugins with an allowlist and confirmation.
 - [API Action](https://github.com/YOURLS/API-action) ☑️ - Example plugin for YOURLS 1.6+ to show how to implement custom API actions.
 - [API Contract](https://github.com/brookestevens/yourls-api-contract) - API action opposite to "expand", to check if a URL has been shortened before.
 - [API Delete](https://github.com/claytondaley/yourls-api-delete) - Add a "delete" action to the API.
@@ -351,6 +353,7 @@ Anything rendering a visual artefact for a short URL, or showing an interstitial
 - [Preview URL with QR Code And Thumbnail](https://github.com/prog-it/yourls-preview-url-with-qrcode-thumbnail) - Add the character '~' to a short URL to display a QR code and thumbnail image before redirection.
 - [QR Code Designer](https://github.com/Waterproof-Web-Wizard-GmbH/yourls-qr-code-designer) 🧪 - Design print-ready QR codes with colours, gradients, dot and corner shapes, a logo placed in the safe area, print check and built-in scan test.
 - [QR Google Charts](https://aiaraldea.github.io/qr-google-charts/) - Another QR Code plugin, using Google Charts API.
+- [QR Styles](https://github.com/joakimus74/yourls-qr-styles) 🧪 - Named QR code styles for short links, refused below 7:1 contrast.
 - [QRCode](https://yourls.org/docs/development/examples/qrcode) ☑️ - Add ".qr" to short URLs to display the shorturl's QR code.
 - [QRCode Local](https://github.com/alexkolodko/yourls-local-qr-code) - Add ".qr" to short URLs to display the shorturl's QR code in SVG, PDF, PNG or JPG (local generation with JS).
 - [QRCode Quickchart](https://github.com/tyler71/yourls-quickchart-qr-code) - QR Code plugin using Quickchart, compatible with a self-hosted Quickchart instance. Default suffix `/qr`.
@@ -373,6 +376,7 @@ Anything acting on many links at once, or managing what happens to a link over t
 - [Database Repair](https://github.com/SachinSAgrawal/YOURLS-Database-Repair) - Contains a one-click utility to reset auto increment and synchronize click counts.
 - [Expiry](https://github.com/joshp23/YOURLS-Expiry) - Defines optional conditions under which links will expire, able to set time and click limited links globally or per individual links.
 - [Limited Links](https://github.com/LeoColomb/yourls-limited-links) ☑️ - Limit the number of redirections of a specific link.
+- [Link check](https://github.com/joakimus74/yourls-link-checker) 🧪 - Batched checks of short link targets for broken destinations, with a private-address guard.
 - [Mass Remove Link](https://github.com/YOURLS/mass-remove-links/) ☑️ - Remove several links at once. Select by date, date range, IP or URL matching.
 - [Mass Update](https://github.com/Binarypark/yourls-api-mass-update) - Adds an API action to mass update links from `old_domain` to `new_domain`.
 - [Prune Inactive Links](https://github.com/Bluscream/yourls-prune-inactive-links-plugin) - Automatically delete old links with no recent clicks.
@@ -388,6 +392,7 @@ Anything adding a user-facing page served by YOURLS beyond the plain redirection
 
 - [Alternative Index](https://github.com/gioxx/YOURLS-AlternativeIndex) - Transform the unused YOURLS root page into a Linktree-style profile page with social links and custom branding.
 - [Asyntai AI Chatbot](https://github.com/asyntai/yourls-ai-chatbot) - Adds an AI chatbot to your public pages. It answers visitor questions from your own content. Needs an Asyntai account (free plan available).
+- [Front Page & Themes](https://github.com/joakimus74/yourls-front-themes) 🧪 - Public front page and shared accessible themes for the front page and login.
 - [Frontend Links](https://github.com/sangcent/yourls.frontend-links) - Link-in-bio page served directly by YOURLS, with sections, links, profile and icons managed from the admin panel. Adds a branded interstitial, a custom 404 page and subdirectory support.
 - [Link Front Page](https://github.com/toineenzo/YOURLS-Link-Front-Page) - Generate a personal landing page with a Linktree-style link list, an Instagram-style image grid, and an About-me block with social-media icons.
 - [Link List](https://gitlab.com/ruthtillman/yourls-linklist) - List recent links added, in the admin interface or on a public page.
@@ -404,6 +409,7 @@ Anything adding a user-facing page served by YOURLS beyond the plain redirection
 
 Anything inserting affiliate parameters, or routing the redirection through an advertising service.
 
+- [Affiliate Switch](https://github.com/joakimus74/yourls-affiliate-switch) 🧪 - Opt-in affiliate tags and an accessible disclosure page for short links.
 - [Amazon Affiliate](https://github.com/floschliep/YOURLS-Amazon-Affiliate) - Adds your Amazon Affiliate Tag to all Amazon URLs before redirection.
 - [Amazon Affiliate With Notice](https://github.com/Trsmoothie/YOURLS-Amazon-Affiliate-With-Redirect-Notice) - Adds your Amazon Affiliate Tag to all Amazon URLs before redirection with a notice of Amazon Affiliate link usage.
 - [Awin Affiliate](https://github.com/lammersbjorn/YOURLS-Awin) - Automatically adds Awin affiliate parameters to URLs from configured merchants.
