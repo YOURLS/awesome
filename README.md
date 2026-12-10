@@ -582,14 +582,6 @@ Run YOURLS as a container.
 - [YOURLS Docker image](https://hub.docker.com/_/yourls/) ☑️ - The official Docker image.
 - [YOURLS Helm chart](https://artifacthub.io/packages/helm/yourls/yourls) ☑️ - The official Helm chart, to run YOURLS on Kubernetes.
 
-### One-click hosting [▵](#install--deploy- "Back to install & deploy")
-
-Platforms that install and update YOURLS for you.
-
-- [Cloudron](https://www.cloudron.io/store/org.yourls.cloudronapp.html) - YOURLS packaged for Cloudron, with automatic updates and backups.
-- [Installatron](https://installatron.com/yourls) - One-click YOURLS install on any host offering Installatron.
-- [Yunohost](https://github.com/YunoHost-Apps/yourls_ynh) - YOURLS packaged as a Yunohost application.
-
 ### OS packages [▵](#install--deploy- "Back to install & deploy")
 
 YOURLS packaged for an OS or distribution.
