@@ -1,7 +1,7 @@
 # Packaged ways to install and host YOURLS.
 #
-# Stuff you install: images, ports, one-click installers, OS packages, etc.
-# A blog post explaining how to do it by hand goes in data/guides.yml.
+# Stuff you install: images, ports, OS packages, etc.
+# (An article explaining how to do it by hand goes in data/guides.yml, not here.)
 #
 # Fields:
 #   name        (required)
@@ -14,9 +14,6 @@ categories:
   - slug: container
     label: Containers
     description: Run YOURLS as a container.
-  - slug: oneclick
-    label: One-click hosting
-    description: Platforms that install and update YOURLS for you.
   - slug: package
     label: OS packages
     description: YOURLS packaged for an OS or distribution.
@@ -39,21 +36,6 @@ deployments:
     url: https://github.com/guessi/docker-yourls
     description: A YOURLS image with several integrated plugins.
     category: container
-
-  - name: Cloudron
-    url: https://www.cloudron.io/store/org.yourls.cloudronapp.html
-    description: YOURLS packaged for Cloudron, with automatic updates and backups.
-    category: oneclick
-
-  - name: Installatron
-    url: https://installatron.com/yourls
-    description: One-click YOURLS install on any host offering Installatron.
-    category: oneclick
-
-  - name: Yunohost
-    url: https://github.com/YunoHost-Apps/yourls_ynh
-    description: YOURLS packaged as a Yunohost application.
-    category: oneclick
 
   - name: FreeBSD Freshport
     url: https://www.freshports.org/www/yourls/
