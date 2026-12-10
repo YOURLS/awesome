@@ -42,6 +42,7 @@ Refer to the top of each `.yml` file for details and help.
 * Host your resource somewhere users can interact with you (blog comments, Git aware site with issues
   or pull requests). This way, official YOURLS resources won't be polluted by questions about your
   material.
+* Note: we don't want to promote any web hosting or 1 click installer.
 
 Open a pull request on the relevant `data/*.yml` file with your change: the `README.md` is regenerated
 automatically, you don't need to run anything locally.
