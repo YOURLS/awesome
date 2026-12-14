@@ -5,6 +5,7 @@ Both bin/validate.py and bin/generate_readme.py import this module, so the notio
 """
 
 import os
+import re
 from dataclasses import dataclass
 
 import yaml
@@ -94,6 +95,7 @@ class Section:
     :param child_kind: Schema name of a child, for the validator
     :param child_label: Field naming a child in messages. None means a child is only named after its parent
     :param count_children: Whether the summary counts children, not entries
+    :param ordered: Whether entries and categories are sorted. False keeps the order written in the file
     """
 
     key: str
@@ -104,11 +106,16 @@ class Section:
     child_kind: str = None
     child_label: str = None
     count_children: bool = False
+    ordered: bool = True
+
+
+# Slug of the category that always comes last, whatever its label.
+CATCH_ALL_CATEGORY = 'misc'
 
 
 # Every data file, in README order.
 SECTIONS = {
-    'official.yml': Section('official', 'official link'),
+    'official.yml': Section('official', 'official link', ordered=False),
     'plugins.yml': Section('plugins', 'plugin'),
     'themes.yml': Section('themes', 'theme', categories=False),
     'translations.yml': Section(
@@ -120,7 +127,7 @@ SECTIONS = {
         nested='entries', child_kind='integration entry', child_label='name',
         count_children=True,
     ),
-    'deployments.yml': Section('deployments', 'deployment'),
+    'deployments.yml': Section('deployments', 'deployment', ordered=False),
     'guides.yml': Section('guides', 'guide', label='title'),
     'showcases.yml': Section('showcases', 'showcase', label='url'),
 }
@@ -192,10 +199,35 @@ def owner(url):
 def sort_key(text):
     """Build a case- and punctuation-insensitive sort key
 
+    A leading scheme is dropped, so that URLs sort on their host.
+
     :param text: The string to sort on
     :return: A normalized string
     """
-    return ''.join(char for char in text.lower() if char.isalnum() or char.isspace()).strip()
+    text = re.sub(r'^[a-z]+://', '', text.lower())
+    return ''.join(char for char in text if char.isalnum() or char.isspace()).strip()
+
+
+def category_key(category):
+    """Build the sort key of a category: by label, the catch-all one last
+
+    :param category: A category dict with slug and label
+    :return: A tuple to sort on
+    """
+    return category.get('slug') == CATCH_ALL_CATEGORY, sort_key(category['label'])
+
+
+def ordered_categories(filename, document):
+    """Return the categories of a document, in display order
+
+    :param filename: File name relative to data/, eg 'plugins.yml'
+    :param document: The parsed document
+    :return: A new list, sorted unless the file keeps a manual order
+    """
+    categories = list(document['categories'])
+    if SECTIONS[filename].ordered:
+        categories.sort(key=category_key)
+    return categories
 
 
 def children(entry, key):

@@ -71,7 +71,7 @@ def test_section_heading():
 
 def test_render_by_category_skips_empty_categories(documents):
     plugins = documents['plugins.yml']
-    block = readme.render_by_category(plugins, 'plugins', readme.bullets)
+    block = readme.render_by_category('plugins.yml', plugins, readme.bullets)
     assert block == '### Links\n\nBlurb.\n\n- [alpha](https://github.com/a/alpha) ☑️🧪 - First.\n- [Beta](https://github.com/a/beta) - Second.'
     assert '### Misc' not in block
 
@@ -141,6 +141,44 @@ def test_render_showcases(documents):
     block = readme.render_showcases(documents['showcases.yml'])
     assert '- https://oe.cd/ - Neat.' in block
     assert '- https://mclrn.co/ by [McLaren](https://www.mclaren.com/).' in block
+
+
+def test_render_showcases_sorts_by_url(documents):
+    documents['showcases.yml']['showcases'].append({'url': 'https://a.example/', 'category': 'design'})
+    block = readme.render_showcases(documents['showcases.yml'])
+    assert block.index('https://a.example/') < block.index('https://oe.cd/')
+
+
+def test_render_platforms_sorts_nested_entries():
+    platforms = [{'platform': 'Bash', 'entries': [
+        {'name': 'zshsomething', 'url': 'z', 'description': 'ZZ'},
+        {'name': 'Bashsomething', 'url': 'b', 'description': 'BB'},
+    ]}]
+    assert readme.render_platforms(platforms) == ['- Bash', '  - [Bashsomething](b) - BB', '  - [zshsomething](z) - ZZ']
+
+
+def test_render_listed_keeps_file_order(documents):
+    official = documents['official.yml']
+    official['categories'].insert(0, {'slug': 'tooling', 'label': 'Tooling', 'description': 'Tools.'})
+    official['official'] += [
+        {'name': 'Zulu', 'url': 'z', 'description': 'Z.', 'category': 'material'},
+        {'name': 'Alpha', 'url': 'a', 'description': 'A.', 'category': 'material'},
+        {'name': 'Kit', 'url': 'k', 'description': 'K.', 'category': 'tooling'},
+    ]
+    block = readme.render_listed('official.yml', official)
+    assert block.index('### Tooling') < block.index('### Official material')
+    assert block.index('[Docs]') < block.index('[Zulu]') < block.index('[Alpha]')
+
+
+def test_render_plugins_sorts_categories_with_misc_last(documents):
+    plugins = documents['plugins.yml']
+    plugins['categories'].append({'slug': 'api', 'label': 'API', 'description': 'A.'})
+    plugins['plugins'] += [
+        {'name': 'M', 'url': 'm', 'description': 'M.', 'category': 'misc'},
+        {'name': 'A', 'url': 'a', 'description': 'A.', 'category': 'api'},
+    ]
+    block = readme.render_plugins(plugins)
+    assert block.index('### API') < block.index('### Links') < block.index('### Misc')
 
 
 # --- Assembly ----------------------------------------------------------------
