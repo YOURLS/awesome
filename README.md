@@ -28,7 +28,7 @@ _Something missing or incorrect? Want to get your work listed? See how you can [
 ## Contents [▴](#custom-top "Back to top")
 
 - [Official Links](#official-links-) - Official guides and tools
-- [Plugins](#plugins-) - what makes YOURLS so versatile and powerful. Currently: **275** plugins listed.
+- [Plugins](#plugins-) - what makes YOURLS so versatile and powerful. Currently: **276** plugins listed.
 - [Themes](#themes-) - to customize how YOURLS looks
 - [Translations](#translations-) - YOURLS in your language
 - [Integrations](#integrations-) - Clients, plugins and apps built on YOURLS
@@ -61,7 +61,7 @@ What the YOURLS team provides to build and test a plugin.
 
 ## Plugins [▴](#custom-top "Back to top")
 
-All known plugins, from the community or the YOURLS team. Currently **275** of them.
+All known plugins, from the community or the YOURLS team. Currently **276** of them.
 
 **🔍 [Search and filter these plugins on awesome.yourls.org](https://awesome.yourls.org/#plugins)**
 
@@ -82,7 +82,7 @@ Willing to get your plugin featured here? Please [contribute](CONTRIBUTING.md)!
 | [Admin interface](#admin-interface-) | 17 |
 | [Database, cache, performance & infrastructure](#database-cache-performance--infrastructure-) | 15 |
 | [Sharing & notifications](#sharing--notifications-) | 17 |
-| [Preview, QR codes & thumbnails](#preview-qr-codes--thumbnails-) | 17 |
+| [Preview, QR codes & thumbnails](#preview-qr-codes--thumbnails-) | 18 |
 | [Bulk operations & link lifecycle](#bulk-operations--link-lifecycle-) | 17 |
 | [Public pages, content & files](#public-pages-content--files-) | 14 |
 | [Monetization & affiliation](#monetization--affiliation-) | 9 |
@@ -362,6 +362,7 @@ Anything rendering a visual artefact for a short URL, or showing an interstitial
 - [Safe Redirect](https://github.com/imydou/yourls-safe-redirect) - A security reminder is displayed before redirecting long links, and custom ads can be inserted on the reminder page.
 - [Snapshot](https://github.com/joshp23/YOURLS-Snapshot) - Visual preview plugin with image caching powered by PhantomJS.
 - [Thumbnail URL image](https://github.com/stevecohenfr/yourls-thumbnail-url) - Get the thumbnail URL image (long URL) by adding `.i` to the end of the keyword.
+- [YOURLS Link Preview](https://github.com/scharez/yourls-link-preview) - Customize the title, description, and image shown when individual short links are shared.
 - [YOURLS-TN](https://github.com/sgiovagnoli/YOURLS-TN) - Display thumbnails on YOURLS admin page and stats page, using thumbnail.ws.
 
 ### Bulk operations & link lifecycle [▵](#plugins- "Back to plugins")
