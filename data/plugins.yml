@@ -1777,3 +1777,9 @@ plugins:
     description: Fetch YouTube page titles via Google API.
     category: links
     tags: [youtube, title, google api, google]
+    
+  - name: YOURLS Link Preview
+    url: https://github.com/scharez/yourls-link-preview
+    description: Customize the title, description, and image shown when individual short links are shared.
+    category: preview
+    tags: [opengraph, social, image]
