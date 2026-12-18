@@ -47,19 +47,24 @@ jobs:
       - name: Validate the data files
         run: python3 bin/validate.py --quiet
 
+      # Contributors can add entries anywhere: put them back in display order.
+      # official.yml and deployments.yml are ordered by hand and left untouched.
+      - name: Sort the data files
+        run: python3 bin/sort_data.py
+
       - name: Regenerate
         run: python3 bin/generate_readme.py
 
-      - name: Commit and push if README changed
+      - name: Commit and push if data or README changed
         run: |
-          if git diff --quiet -- README.md; then
-            echo 'README.md is already up to date, nothing to commit.'
+          if git diff --quiet -- README.md data/; then
+            echo 'data/ and README.md are already up to date, nothing to commit.'
             exit 0
           fi
           git config user.name '${{ steps.app-token.outputs.app-slug }}[bot]'
           git config user.email '${{ steps.get-user-id.outputs.user-id }}+${{ steps.app-token.outputs.app-slug }}[bot]@users.noreply.github.com'
-          git add README.md
-          git commit -m 'Regenerate README from data/'
+          git add README.md data/
+          git commit -m 'Sort data/ and regenerate README'
           # Another merge may have landed while this job was running.
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"

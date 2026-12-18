@@ -1,5 +1,7 @@
 # Packaged ways to install and host YOURLS.
 #
+# Unlike the other files, this one is never sorted: categories and entries show in the order written here.
+#
 # Stuff you install: images, ports, OS packages, etc.
 # (An article explaining how to do it by hand goes in data/guides.yml, not here.)
 #

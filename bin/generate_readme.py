@@ -128,13 +128,14 @@ def by_name(entries, key='name'):
     return sorted(entries, key=lambda item: data.sort_key(item[key]))
 
 
-def bullets(entries):
-    """Render entries as a sorted list of bullets
+def bullets(entries, ordered=True):
+    """Render entries as a list of bullets
 
     :param entries: List of entry dicts with name, url and description
+    :param ordered: Sort by name when True, keep the given order otherwise
     :return: List of Markdown lines
     """
-    return [bullet(entry) for entry in by_name(entries)]
+    return [bullet(entry) for entry in (by_name(entries) if ordered else entries)]
 
 
 def group_by(items, key):
@@ -164,17 +165,17 @@ def section(category, suffix='', blurb=True):
     return lines
 
 
-def render_by_category(document, key, render):
+def render_by_category(filename, document, render):
     """Render a file as one sub-section per category, in category order
 
+    :param filename: File name relative to data/, eg 'plugins.yml'
     :param document: A parsed document with a categories block
-    :param key: Root key holding the entries
     :param render: Function turning a list of entries into markdown lines
     :return: The markdown block. Empty categories render nothing: no link can point at a dead anchor.
     """
-    groups = group_by(document[key], lambda item: item['category'])
+    groups = group_by(document[data.SECTIONS[filename].key], lambda item: item['category'])
     blocks = []
-    for category in document['categories']:
+    for category in data.ordered_categories(filename, document):
         entries = groups[category['slug']]
         if entries:
             blocks.append('\n'.join(section(category) + render(entries)))
@@ -192,7 +193,7 @@ def render_plugin_index(document):
     counts = Counter(plugin['category'] for plugin in document['plugins'])
 
     lines = ['| Category | Plugins |', '| --- | ---: |']
-    for category in document['categories']:
+    for category in data.ordered_categories('plugins.yml', document):
         if not counts[category['slug']]:
             continue
         target = f'[{category["label"]}](#{anchor(category["label"])})'
@@ -208,7 +209,7 @@ def render_plugins(document):
     :param document: The parsed plugins.yml document
     :return: The markdown block
     """
-    return render_by_category(document, 'plugins', bullets)
+    return render_by_category('plugins.yml', document, bullets)
 
 
 def render_themes(document):
@@ -266,7 +267,7 @@ def render_platforms(platforms):
             continue
 
         lines.append(f'- {platform["platform"]}')
-        lines.extend(bullet(entry, indent='  ') for entry in entries)
+        lines.extend(bullet(entry, indent='  ') for entry in by_name(entries))
         if platform.get('note'):
             lines.append(f'  - {platform["note"]}')
     return lines
@@ -278,19 +279,19 @@ def render_integrations(document):
     :param document: The parsed integrations.yml document
     :return: The markdown block
     """
-    return render_by_category(document, 'integrations', render_platforms)
+    return render_by_category('integrations.yml', document, render_platforms)
 
 
-def render_listed(document, key):
-    """Render a flat, categorized list of name/url/description entries
+def render_listed(filename, document):
+    """Render a flat, categorized list of name/url/description entries, in file order
 
-    Shared by deployments.yml and official.yml, which have the same structure.
+    Shared by deployments.yml and official.yml, which have the same structure and are ordered by hand.
 
+    :param filename: File name relative to data/, eg 'official.yml'
     :param document: The parsed document
-    :param key: Root key holding the entries
     :return: The markdown block
     """
-    return render_by_category(document, key, bullets)
+    return render_by_category(filename, document, lambda entries: bullets(entries, ordered=False))
 
 
 def render_guide_entries(entries):
@@ -327,7 +328,7 @@ def render_guides(document):
     :return: The markdown block
     """
     blocks = []
-    for category in document['categories']:
+    for category in data.ordered_categories('guides.yml', document):
         in_category = [item for item in document['guides'] if item['category'] == category['slug']]
         english = [item for item in in_category if item.get('lang', 'en') == 'en']
         others = [item for item in in_category if item.get('lang', 'en') != 'en']
@@ -339,13 +340,13 @@ def render_guides(document):
 
 
 def render_showcase_entries(entries):
-    """Render showcases in file order, the site URL being the link text
+    """Render showcases sorted by URL, the site URL being the link text
 
     :param entries: List of showcase dicts
     :return: List of markdown lines
     """
     lines = []
-    for entry in entries:
+    for entry in by_name(entries, 'url'):
         line = f'- {entry["url"]}{badges(entry)}'
         if entry.get('by'):
             by = f'[{entry["by"]}]({entry["by_url"]})' if entry.get('by_url') else entry['by']
@@ -360,7 +361,7 @@ def render_showcases(document):
     :param document: The parsed showcases.yml document
     :return: The markdown block
     """
-    return render_by_category(document, 'showcases', render_showcase_entries)
+    return render_by_category('showcases.yml', document, render_showcase_entries)
 
 
 # --- Assembly ----------------------------------------------------------------
@@ -471,14 +472,14 @@ def render_all(documents):
     """
     plugins = documents['plugins.yml']
     return {
-        'official.list': render_listed(documents['official.yml'], 'official'),
+        'official.list': render_listed('official.yml', documents['official.yml']),
         'plugins.count': str(len(plugins['plugins'])),
         'plugins.index': render_plugin_index(plugins),
         'plugins.list': render_plugins(plugins),
         'themes.list': render_themes(documents['themes.yml']),
         'translations.list': render_translations(documents['translations.yml']),
         'integrations.list': render_integrations(documents['integrations.yml']),
-        'deployments.list': render_listed(documents['deployments.yml'], 'deployments'),
+        'deployments.list': render_listed('deployments.yml', documents['deployments.yml']),
         'guides.list': render_guides(documents['guides.yml']),
         'showcases.list': render_showcases(documents['showcases.yml']),
     }

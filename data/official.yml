@@ -1,6 +1,8 @@
 
 # Links maintained by the YOURLS team itself.
 #
+# Unlike the other files, this one is never sorted: categories and entries show in the order written here.
+#
 # What does not belong here: anything the community maintains, however good.
 # Official plugins are in data/plugins.yml, flagged with `official: true`
 #
