@@ -1577,6 +1577,12 @@ plugins:
     category: infrastructure
     tags: [database, driver, shared hosting]
 
+  - name: Stapleport Tips
+    url: https://github.com/ZWJKFLC/yourls-stapleport
+    description: Adds a page for voluntary fixed-amount crypto tips on your short domain using Stapleport Collect.
+    category: monetization
+    tags: [tips, donations, crypto]
+
   - name: Static Titles
     url: https://github.com/softius/yourls-static-titles
     description: Provide two options to avoid the network traffic when retrieving URL titles.
