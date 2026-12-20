@@ -28,7 +28,7 @@ _Something missing or incorrect? Want to get your work listed? See how you can [
 ## Contents [▴](#custom-top "Back to top")
 
 - [Official Links](#official-links-) - Official guides and tools
-- [Plugins](#plugins-) - what makes YOURLS so versatile and powerful. Currently: **276** plugins listed.
+- [Plugins](#plugins-) - what makes YOURLS so versatile and powerful. Currently: **277** plugins listed.
 - [Themes](#themes-) - to customize how YOURLS looks
 - [Translations](#translations-) - YOURLS in your language
 - [Integrations](#integrations-) - Clients, plugins and apps built on YOURLS
@@ -61,7 +61,7 @@ What the YOURLS team provides to build and test a plugin.
 
 ## Plugins [▴](#custom-top "Back to top")
 
-All known plugins, from the community or the YOURLS team. Currently **276** of them.
+All known plugins, from the community or the YOURLS team. Currently **277** of them.
 
 **🔍 [Search and filter these plugins on awesome.yourls.org](https://awesome.yourls.org/#plugins)**
 
@@ -85,7 +85,7 @@ Willing to get your plugin featured here? Please [contribute](CONTRIBUTING.md)!
 | [Preview, QR codes & thumbnails](#preview-qr-codes--thumbnails-) | 18 |
 | [Bulk operations & link lifecycle](#bulk-operations--link-lifecycle-) | 17 |
 | [Public pages, content & files](#public-pages-content--files-) | 14 |
-| [Monetization & affiliation](#monetization--affiliation-) | 9 |
+| [Monetization & affiliation](#monetization--affiliation-) | 10 |
 | [Development & debugging](#development--debugging-) | 7 |
 | [Misc / Others / Unsorted](#misc--others--unsorted-) | 3 |
 
@@ -418,6 +418,7 @@ Anything inserting affiliate parameters, or routing the redirection through an a
 - [Conditional URLAds (WebUI)](https://github.com/8Mi-Tech/yourls-conditional-urlads) - A fork of Conditional URLAds with settings editable directly from a web page.
 - [iTunes-Affiliate](https://github.com/floschliep/YOURLS-iTunes-Affiliate) - Adds your iTunes Affiliate-Token to all iTunes URLs before redirection.
 - [Skimlinks](https://github.com/mtttmpl/YOURLS-Plugin--Skimlinks) - Push all links through Skimlinks to automatically embed affiliate codes.
+- [Stapleport Tips](https://github.com/ZWJKFLC/yourls-stapleport) - Adds a page for voluntary fixed-amount crypto tips on your short domain using Stapleport Collect.
 - [Ultimate Ad Redirect](https://github.com/master3395/YOURLS-Ultimate-Ad-Redirect) - An advanced and feature-rich redirect plugin for YOURLS with customizable ads, countdown timer, and comprehensive analytics.
 
 ### Development & debugging [▵](#plugins- "Back to plugins")
