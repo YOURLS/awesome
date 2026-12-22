@@ -74,6 +74,22 @@ def test_sort_key_ignores_case_and_punctuation():
     assert data.sort_key('  ∞² Theme!') == '² theme'
     assert data.sort_key('QR-Code') == 'qrcode'
     assert sorted(['b', 'A', '_c'], key=data.sort_key) == ['A', 'b', '_c']
+    assert data.sort_key('https://Oe.cd/') == 'oecd'
+
+
+def test_categories_sort_by_label_with_the_catch_all_last(documents):
+    plugins = documents['plugins.yml']
+    plugins['categories'].insert(0, {'slug': 'zed', 'label': 'Zed', 'description': 'Z.'})
+    plugins['categories'].append({'slug': 'api', 'label': 'API', 'description': 'A.'})
+    ordered = data.ordered_categories('plugins.yml', plugins)
+    assert [category['slug'] for category in ordered] == ['api', 'links', 'zed', 'misc']
+
+
+def test_manual_files_keep_their_category_order(documents):
+    official = documents['official.yml']
+    official['categories'].append({'slug': 'aaa', 'label': 'AAA', 'description': 'A.'})
+    ordered = data.ordered_categories('official.yml', official)
+    assert [category['slug'] for category in ordered] == ['material', 'aaa']
 
 
 def test_children_only_returns_mappings():
