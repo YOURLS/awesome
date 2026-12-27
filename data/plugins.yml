@@ -429,6 +429,12 @@ plugins:
     category: admin
     tags: [typo, cosmetic]
 
+  - name: Captcha Hub
+    url: https://github.com/master3395/nt-captcha-hub
+    description: Protects admin login, public shorten, and upload with Cloudflare Turnstile, Google reCAPTCHA v2 or v3, hCaptcha, Friendly Captcha, or mCaptcha.
+    category: security
+    tags: [captcha, spam, login, public]
+
   - name: CAS Plugin
     url: https://github.com/nicwaller/yourls-cas-plugin
     description: Enable authentication through a CAS server.
