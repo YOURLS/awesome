@@ -459,6 +459,12 @@ plugins:
     category: links
     tags: [lowercase, uppercase, typo]
 
+  - name: Change Account
+    url: https://github.com/master3395/nt-change-account
+    description: Changes the signed-in username and/or password after the current password and a confirmation step, then stores a hashed password.
+    category: auth
+    tags: [password, config, login]
+
   - name: Change Error Messages
     url: https://github.com/adigitalife/yourls-change-error-messages
     description: Changes the error message when a keyword or URL already exists and displays the long URL.
