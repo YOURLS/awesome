@@ -28,7 +28,7 @@ _Something missing or incorrect? Want to get your work listed? See how you can [
 ## Contents [▴](#custom-top "Back to top")
 
 - [Official Links](#official-links-) - Official guides and tools
-- [Plugins](#plugins-) - what makes YOURLS so versatile and powerful. Currently: **278** plugins listed.
+- [Plugins](#plugins-) - what makes YOURLS so versatile and powerful. Currently: **279** plugins listed.
 - [Themes](#themes-) - to customize how YOURLS looks
 - [Translations](#translations-) - YOURLS in your language
 - [Integrations](#integrations-) - Clients, plugins and apps built on YOURLS
@@ -61,7 +61,7 @@ What the YOURLS team provides to build and test a plugin.
 
 ## Plugins [▴](#custom-top "Back to top")
 
-All known plugins, from the community or the YOURLS team. Currently **278** of them.
+All known plugins, from the community or the YOURLS team. Currently **279** of them.
 
 **🔍 [Search and filter these plugins on awesome.yourls.org](https://awesome.yourls.org/#plugins)**
 
@@ -75,7 +75,7 @@ Willing to get your plugin featured here? Please [contribute](CONTRIBUTING.md)!
 | --- | ---: |
 | [Link creation, keywords & metadata](#link-creation-keywords--metadata-) | 32 |
 | [Redirection & link behaviour](#redirection--link-behaviour-) | 35 |
-| [Authentication, users & access control](#authentication-users--access-control-) | 30 |
+| [Authentication, users & access control](#authentication-users--access-control-) | 31 |
 | [Anti-spam, security, privacy & moderation](#anti-spam-security-privacy--moderation-) | 25 |
 | [Statistics, logs & analytics](#statistics-logs--analytics-) | 21 |
 | [API](#api-) | 17 |
@@ -181,6 +181,7 @@ Anything governing who can log in, how they authenticate, or what they may see a
 - [Block details while not login](https://github.com/taozhiyu/block-details-while-not-login) - Blocks access to the details page when not logged in.
 - [CAS Plugin](https://github.com/nicwaller/yourls-cas-plugin) - Enable authentication through a CAS server.
 - [cAuth](https://github.com/joshp23/YOURLS-cAuth) - Client side SSL certificate authentication for admin pages.
+- [Change Account](https://github.com/master3395/nt-change-account) - Changes the signed-in username and/or password after the current password and a confirmation step, then stores a hashed password.
 - [Change Password](https://github.com/ozh/yourls-change-password) ☑️ - Change your password from within YOURLS instead of editing the config file.
 - [Change Password @vvanasten](https://github.com/vvanasten/YOURLS-Change-Password) - Allow users to change their password via the administration interface.
 - [Database Users for YOURLS](https://github.com/RayHollister/database-users-for-YOURLS) - Manage your YOURLS users in the admin menu instead of the config file, let users set their own password, and create admin users that can reset passwords and create other users.
