@@ -28,7 +28,7 @@ _Something missing or incorrect? Want to get your work listed? See how you can [
 ## Contents [▴](#custom-top "Back to top")
 
 - [Official Links](#official-links-) - Official guides and tools
-- [Plugins](#plugins-) - what makes YOURLS so versatile and powerful. Currently: **277** plugins listed.
+- [Plugins](#plugins-) - what makes YOURLS so versatile and powerful. Currently: **278** plugins listed.
 - [Themes](#themes-) - to customize how YOURLS looks
 - [Translations](#translations-) - YOURLS in your language
 - [Integrations](#integrations-) - Clients, plugins and apps built on YOURLS
@@ -61,7 +61,7 @@ What the YOURLS team provides to build and test a plugin.
 
 ## Plugins [▴](#custom-top "Back to top")
 
-All known plugins, from the community or the YOURLS team. Currently **277** of them.
+All known plugins, from the community or the YOURLS team. Currently **278** of them.
 
 **🔍 [Search and filter these plugins on awesome.yourls.org](https://awesome.yourls.org/#plugins)**
 
@@ -76,7 +76,7 @@ Willing to get your plugin featured here? Please [contribute](CONTRIBUTING.md)!
 | [Link creation, keywords & metadata](#link-creation-keywords--metadata-) | 32 |
 | [Redirection & link behaviour](#redirection--link-behaviour-) | 35 |
 | [Authentication, users & access control](#authentication-users--access-control-) | 30 |
-| [Anti-spam, security, privacy & moderation](#anti-spam-security-privacy--moderation-) | 24 |
+| [Anti-spam, security, privacy & moderation](#anti-spam-security-privacy--moderation-) | 25 |
 | [Statistics, logs & analytics](#statistics-logs--analytics-) | 21 |
 | [API](#api-) | 17 |
 | [Admin interface](#admin-interface-) | 17 |
@@ -212,6 +212,7 @@ Anything blocking abusive submissions, checking destinations against a reputatio
 - [Blacklist Domains](https://github.com/AlkalineJaunt/YourlsBlacklistDomains) - A simple plugin to blacklist domains from shortening URLs.
 - [Blacklist IPs](https://github.com/LudoBoggio/YourlsBlacklistIPs) - A simple plugin to blacklist IPs from shortening URLs.
 - [BlackList User-Agent](https://github.com/8Mi-Tech/yourls-ban-useragent) - A simple plugin to blacklist User-Agent from shortening URLs.
+- [Captcha Hub](https://github.com/master3395/nt-captcha-hub) - Protects admin login, public shorten, and upload with Cloudflare Turnstile, Google reCAPTCHA v2 or v3, hCaptcha, Friendly Captcha, or mCaptcha.
 - [Compliance](https://github.com/joshp23/YOURLS-Compliance) - Anti-abuse plugin, designed to address link complaints from 3rd parties.
 - [Domain Allowlist + Alerts](https://github.com/seventhsite/yourls-domain-allowlist) - Restrict shortening to an allowlist of domains, with an admin page (one-click-allow rejected domains) and throttled Telegram alerts. No extra DB table, no cron.
 - [Domain Limit](https://github.com/nicwaller/yourls-domainlimit-plugin) - Limit the domains that users can create shortlinks to.
